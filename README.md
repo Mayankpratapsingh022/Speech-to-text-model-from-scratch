@@ -4,7 +4,7 @@
 
 A Transformer-based speech-to-text model built from scratch in PyTorch. Raw audio waveforms go in, text transcriptions come out. No pre-trained models, no external APIs. Every component is written and trained from zero.
 
-For a detailed walkthrough of the architecture and the reasoning behind each component, read the [blog post](https://www.mayankpratapsingh.in/chapters/speech-to-text-from-scratch).
+For a detailed walkthrough of the architecture and the reasoning behind each component, read the [blog post](https://blogs.mayankpratapsingh.in/chapters/speech-to-text-from-scratch).
 
 ## The problem with raw audio
 
